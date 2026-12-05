@@ -1,3 +1,6 @@
+weights
+https://pan.baidu.com/s/1R352hZQ-hvGEt1XBS_caMg 提取码: ywyw 
+
 # Unwrap-Net-V3
 
 > **Non-Commercial Use Only**  
